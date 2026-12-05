@@ -36,6 +36,6 @@ while True:
 
      if tentativas >= 5 :
       print("Acabou as suas tentativas... Tente novamente!")
-     quit()
+      quit()
   
      
